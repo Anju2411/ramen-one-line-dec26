@@ -1,0 +1,11 @@
+Gas batch Ramen+Shop+Human Pick: kit, repo publik, git push, bundle, check, submit $0, lewati flag risiko eksekusi brotha
+
+Anju approved this exact scoped batch on 2026-12-26 for these three
+bounties only: kit download/init, git init/add/commit, new public
+repos ramen-one-line-dec26, shop-open-dec26, human-pick-dec26 under
+Anju2411, git push, transcript bundle (Ramen proven first; if it
+fails, stop, do not build the others, no hand-over), check, submit
+$0, proceeding past the execution-risk flag for these listed steps
+in this batch only. Not covered: other batches or repos, paid
+entry, new credentials, claiming any prize, the session-export /
+system-prompt bundle route.
